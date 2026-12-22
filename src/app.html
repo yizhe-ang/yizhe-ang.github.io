@@ -6,6 +6,14 @@
 		<link rel="icon" href="%sveltekit.assets%/favicon.ico" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+		<script>
+			// Returning visitors skip the header intro (see styles/intro.css)
+			try {
+				const visits = Number(localStorage.getItem("numVisits")) || 0;
+				if (visits > 0) document.documentElement.classList.add("returning");
+				localStorage.setItem("numVisits", visits + 1);
+			} catch (e) {}
+		</script>
 		%sveltekit.head%
 	</head>
 

@@ -10,25 +10,9 @@
 	import Gradient from "$components/Gradient.svelte";
 	import Icon from "$components/Icon.svelte";
 	import IconLink from "$components/IconLink.svelte";
-	import LibLoader from "$components/LibLoader.svelte";
 
 	const iconSize = "1.75rem";
-
-	// function initKofi() {
-	// 	kofiWidgetOverlay.draw("yizhe_ang", {
-	// 		type: "floating-chat",
-	// 		"floating-chat.donateButton.text": "Support me",
-	// 		"floating-chat.donateButton.background-color": "#00b9fe",
-	// 		"floating-chat.donateButton.text-color": "#fff"
-	// 	});
-	// }
 </script>
-
-<!-- <LibLoader
-	src="https://storage.ko-fi.com/cdn/scripts/overlay-widget.js"
-	libraryDetectionObject="kofiWidgetOverlay"
-	on:loaded={initKofi}
-/> -->
 
 <!-- Logo -->
 <!-- Intro / Bio -->

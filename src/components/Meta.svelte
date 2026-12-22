@@ -7,30 +7,14 @@
 	export let url = "https://yizhe-ang.github.io/";
 	export let keywords =
 		"web design, data science, data visualization, machine learning";
-	// FIXME: Fix social image
-	export let socialImg = `${base}/social.png`;
+	// Crawlers need an absolute URL
+	export let socialImg = `${url}social.png`;
 
+	// Only the fonts used above the fold; the rest load on demand via @font-face
 	export let preloadFont = [
 		"/fonts/formadjrdisplay-regular-webfont.woff2",
 		"/fonts/formadjrdisplay-bold-webfont.woff2",
-		"/fonts/formadjrdisplay-italic-webfont.woff2",
-		"/fonts/formadjrdisplay-bolditalic-webfont.woff2",
-		"/fonts/formadjrdeck-regular-webfont.woff2",
-		"/fonts/formadjrdeck-bold-webfont.woff2",
-		"/fonts/formadjrdeck-italic-webfont.woff2",
-		"/fonts/formadjrdeck-bolditalic-webfont.woff2",
-		"/fonts/formadjrtext-regular-webfont.woff2",
-		"/fonts/formadjrtext-bold-webfont.woff2",
-		"/fonts/formadjrtext-italic-webfont.woff2",
-		"/fonts/formadjrtext-bolditalic-webfont.woff2",
-		"/fonts/ManifoldExtendedCF-Regular.woff2",
-		"/fonts/ManifoldExtendedCF-RegularOblique.woff2",
-		"/fonts/ManifoldExtendedCF-Bold.woff2",
-		"/fonts/ManifoldExtendedCF-BoldOblique.woff2",
-		"/fonts/ManifoldExtendedCF-ExtraBold.woff2",
-		"/fonts/ManifoldExtendedCF-ExtraBoldOblique.woff2",
-		"/fonts/ManifoldExtendedCF-Heavy.woff2",
-		"/fonts/ManifoldExtendedCF-HeavyOblique.woff2"
+		"/fonts/formadjrdeck-regular-webfont.woff2"
 	].map((d) => base + d);
 </script>
 
@@ -61,7 +45,7 @@
 
 	<meta name="robots" content="max-image-preview:large" />
 
-	<link rel="canonical" href="{url}/" />
+	<link rel="canonical" href={url} />
 
 	{#each preloadFont as href}
 		<link rel="preload" {href} as="font" type="font/woff2" crossorigin />

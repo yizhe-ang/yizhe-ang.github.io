@@ -1,11 +1,4 @@
-<script>
-	// Gradient to dark (like a shadow)
-	// Add texture
-	import TexturePattern from "$components/TexturePattern.svelte";
-</script>
-
 <footer>
-	<!-- <TexturePattern /> -->
 	<a class="kofi-link" href="https://ko-fi.com/U7U4NH69A" target="_blank"
 		><img
 			height="48"
@@ -25,8 +18,8 @@
 		overflow: hidden;
 
 		background-color: var(--color-light-green);
-		/* TODO: Self-host the image */
-		background-image: url("https://www.transparenttextures.com/patterns/clean-gray-paper.png");
+		/* Flattened onto --color-light-green; re-export if that colour changes */
+		background-image: url("/textures/clean-gray-paper.webp");
 
     display: flex;
     justify-content: center;

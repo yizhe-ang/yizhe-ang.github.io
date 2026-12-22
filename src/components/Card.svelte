@@ -10,10 +10,11 @@
 	import { Award } from "lucide-svelte";
 
 	export let data;
+	export let eager = false;
 
 	function toMonthName(monthNumber) {
-		const date = new Date();
-		date.setMonth(monthNumber - 1);
+		// Fix the day to the 1st: setMonth() on today's date overflows on the 29th-31st
+		const date = new Date(2000, monthNumber - 1, 1);
 
 		return date.toLocaleString("en-US", {
 			month: "short"
@@ -34,13 +35,12 @@
 			{/each}
 		</div>
 	</div>
-	<!-- FIXME: Lazy loading for images? Image optimization -->
 	<a href={`${base}${data.url}`} target="_blank" rel="noopener">
 		<div class="img-wrapper">
 			<img
 				src={data.imgUrl}
 				alt={`Preview image of the work "${data.title}: ${data.subtitle}"`}
-				loading="lazy"
+				loading={eager ? "eager" : "lazy"}
 			/>
 		</div>
 		<div class="title">
@@ -156,6 +156,31 @@
 		/* transform: perspective(250px) rotateY(5deg) rotateX(5deg); */
 		transform: perspective(250px) rotateY(7deg);
 		box-shadow: var(--shadow-2xl);
+	}
+
+	@keyframes swing-in {
+		from {
+			transform: perspective(250px) rotateY(30deg);
+		}
+		to {
+			transform: perspective(250px) rotateY(0deg);
+		}
+	}
+
+	@media (prefers-reduced-motion: no-preference) {
+		.img-wrapper {
+			/* --i is set per card in Works.svelte */
+			animation: swing-in 0.5s ease-out
+				calc(var(--content-delay) + var(--i, 0) * 60ms) backwards;
+		}
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.img-wrapper,
+		article:hover .img-wrapper {
+			transform: none;
+			transition: none;
+		}
 	}
 
 	img {

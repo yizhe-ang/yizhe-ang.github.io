@@ -6,9 +6,9 @@
 
 <Link {href}>
   <slot name="icon" />
-  <div class="visually-hidden">
+  <span class="visually-hidden">
     <slot name="label" />
-  </div>
+  </span>
 </Link>
 
 <style>

@@ -1,0 +1,40 @@
+/* Page intro. Pure CSS, so content shows without waiting for JavaScript. */
+:root {
+	--content-delay: 0.7s;
+}
+
+:root.returning {
+	--content-delay: 0s;
+}
+
+@keyframes fade-in {
+	from {
+		opacity: 0;
+	}
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	:root:not(.returning) :is(h1, #visual, #interactive, #stories, #explorables) {
+		animation: fade-in 0.5s ease-out backwards;
+	}
+
+	:root:not(.returning) #visual {
+		animation-delay: 0.2s;
+	}
+
+	:root:not(.returning) #interactive {
+		animation-delay: 0.25s;
+	}
+
+	:root:not(.returning) #stories {
+		animation-delay: 0.4s;
+	}
+
+	:root:not(.returning) #explorables {
+		animation-delay: 0.45s;
+	}
+
+	:root:not(.returning) :is(#socials, #grid-pattern, #gradient, .works) {
+		animation: fade-in 0.5s ease-out var(--content-delay) backwards;
+	}
+}

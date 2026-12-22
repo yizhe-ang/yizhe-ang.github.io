@@ -11,18 +11,20 @@
 
 	export let type;
 	export let data;
+	// Number of leading cards visible on load, whose images should not be lazy
+	export let eagerCount = 0;
 </script>
 
 <section class="works" id={type}>
 	<!-- <div class="spacer" /> -->
-	<div id="title-portfolio" class="title-wrapper">
+	<div class="title-wrapper">
 		<h2>{type}</h2>
 	</div>
-	<div id="scroller" class="horizontal-media-scroller">
+	<div class="horizontal-media-scroller">
 		<!-- <Card data={datum} /> -->
-		{#each data as d}
-			<div class="card-wrapper">
-				<Card data={d} />
+		{#each data as d, i}
+			<div class="card-wrapper" style:--i={Math.min(i, 5)}>
+				<Card data={d} eager={i < eagerCount} />
 			</div>
 		{/each}
 	</div>
@@ -33,7 +35,8 @@
 		padding-top: 8px;
 
 		background-color: var(--color-gray-50);
-		background-image: url("https://www.transparenttextures.com/patterns/redox-02.png");
+		/* Flattened onto --color-gray-50; re-export if that colour changes */
+		background-image: url("/textures/redox-02.webp");
 	}
 
 	.spacer {
@@ -85,6 +88,13 @@
 	} */
 	.card-wrapper {
 		border-right: 2px solid var(--color-gray-300);
+	}
+
+	@media (prefers-reduced-motion: no-preference) {
+		.card-wrapper {
+			animation: fade-in 0.5s ease-out
+				calc(var(--content-delay) + var(--i) * 60ms) backwards;
+		}
 	}
 
 	.card-wrapper:last-of-type {
