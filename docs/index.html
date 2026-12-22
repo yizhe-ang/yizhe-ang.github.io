@@ -6,13 +6,16 @@
 		<link rel="icon" href="./favicon.ico" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-		<meta http-equiv="content-security-policy" content=""><title>Yi Zhe Ang</title><meta name="description" content="I like making visual and interactive stories and explorables." data-svelte="svelte-1ykjl06"><meta name="author" content="Yi Zhe Ang" data-svelte="svelte-1ykjl06"><meta name="news_keywords" content="web design, data science, data visualization, machine learning" data-svelte="svelte-1ykjl06"><meta property="og:title" content="Yi Zhe Ang" data-svelte="svelte-1ykjl06"><meta property="og:site_name" content="Yi Zhe Ang" data-svelte="svelte-1ykjl06"><meta property="og:url" content="https://yizhe-ang.github.io/" data-svelte="svelte-1ykjl06"><meta property="og:description" content="I like making visual and interactive stories and explorables." data-svelte="svelte-1ykjl06"><meta property="og:type" content="article" data-svelte="svelte-1ykjl06"><meta property="og:locale" content="en_US" data-svelte="svelte-1ykjl06"><meta property="og:image" content="/social.png" data-svelte="svelte-1ykjl06"><meta name="twitter:card" content="summary_large_image" data-svelte="svelte-1ykjl06"><meta name="twitter:site" content="https://yizhe-ang.github.io/" data-svelte="svelte-1ykjl06"><meta name="twitter:creator" content="@yizhe_ang" data-svelte="svelte-1ykjl06"><meta name="twitter:title" content="Yi Zhe Ang" data-svelte="svelte-1ykjl06"><meta name="twitter:description" content="I like making visual and interactive stories and explorables." data-svelte="svelte-1ykjl06"><meta name="twitter:image:src" content="/social.png" data-svelte="svelte-1ykjl06"><meta name="robots" content="max-image-preview:large" data-svelte="svelte-1ykjl06"><link rel="canonical" href="https://yizhe-ang.github.io//" data-svelte="svelte-1ykjl06"><link rel="preload" href="/fonts/formadjrdisplay-regular-webfont.woff2" as="font" type="font/woff2" crossorigin data-svelte="svelte-1ykjl06"><link rel="preload" href="/fonts/formadjrdisplay-bold-webfont.woff2" as="font" type="font/woff2" crossorigin data-svelte="svelte-1ykjl06"><link rel="preload" href="/fonts/formadjrdisplay-italic-webfont.woff2" as="font" type="font/woff2" crossorigin data-svelte="svelte-1ykjl06"><link rel="preload" href="/fonts/formadjrdisplay-bolditalic-webfont.woff2" as="font" type="font/woff2" crossorigin data-svelte="svelte-1ykjl06"><link rel="preload" href="/fonts/formadjrdeck-regular-webfont.woff2" as="font" type="font/woff2" crossorigin data-svelte="svelte-1ykjl06"><link rel="preload" href="/fonts/formadjrdeck-bold-webfont.woff2" as="font" type="font/woff2" crossorigin data-svelte="svelte-1ykjl06"><link rel="preload" href="/fonts/formadjrdeck-italic-webfont.woff2" as="font" type="font/woff2" crossorigin data-svelte="svelte-1ykjl06"><link rel="preload" href="/fonts/formadjrdeck-bolditalic-webfont.woff2" as="font" type="font/woff2" crossorigin data-svelte="svelte-1ykjl06"><link rel="preload" href="/fonts/formadjrtext-regular-webfont.woff2" as="font" type="font/woff2" crossorigin data-svelte="svelte-1ykjl06"><link rel="preload" href="/fonts/formadjrtext-bold-webfont.woff2" as="font" type="font/woff2" crossorigin data-svelte="svelte-1ykjl06"><link rel="preload" href="/fonts/formadjrtext-italic-webfont.woff2" as="font" type="font/woff2" crossorigin data-svelte="svelte-1ykjl06"><link rel="preload" href="/fonts/formadjrtext-bolditalic-webfont.woff2" as="font" type="font/woff2" crossorigin data-svelte="svelte-1ykjl06"><link rel="preload" href="/fonts/ManifoldExtendedCF-Regular.woff2" as="font" type="font/woff2" crossorigin data-svelte="svelte-1ykjl06"><link rel="preload" href="/fonts/ManifoldExtendedCF-RegularOblique.woff2" as="font" type="font/woff2" crossorigin data-svelte="svelte-1ykjl06"><link rel="preload" href="/fonts/ManifoldExtendedCF-Bold.woff2" as="font" type="font/woff2" crossorigin data-svelte="svelte-1ykjl06"><link rel="preload" href="/fonts/ManifoldExtendedCF-BoldOblique.woff2" as="font" type="font/woff2" crossorigin data-svelte="svelte-1ykjl06"><link rel="preload" href="/fonts/ManifoldExtendedCF-ExtraBold.woff2" as="font" type="font/woff2" crossorigin data-svelte="svelte-1ykjl06"><link rel="preload" href="/fonts/ManifoldExtendedCF-ExtraBoldOblique.woff2" as="font" type="font/woff2" crossorigin data-svelte="svelte-1ykjl06"><link rel="preload" href="/fonts/ManifoldExtendedCF-Heavy.woff2" as="font" type="font/woff2" crossorigin data-svelte="svelte-1ykjl06"><link rel="preload" href="/fonts/ManifoldExtendedCF-HeavyOblique.woff2" as="font" type="font/woff2" crossorigin data-svelte="svelte-1ykjl06">
-	<link rel="stylesheet" href="/_app/immutable/assets/index-4fef856a.css">
-	<link rel="modulepreload" href="/_app/immutable/start-61ef02b1.js">
-	<link rel="modulepreload" href="/_app/immutable/chunks/index-26e16195.js">
-	<link rel="modulepreload" href="/_app/immutable/chunks/paths-e27bc255.js">
-	<link rel="modulepreload" href="/_app/immutable/layout.svelte-bee8a46f.js">
-	<link rel="modulepreload" href="/_app/immutable/pages/index.svelte-08252769.js">
+		<script>
+			// Returning visitors skip the header intro (see styles/intro.css)
+			try {
+				const visits = Number(localStorage.getItem("numVisits")) || 0;
+				if (visits > 0) document.documentElement.classList.add("returning");
+				localStorage.setItem("numVisits", visits + 1);
+			} catch (e) {}
+		</script>
+		<meta http-equiv="content-security-policy" content=""><title>Yi Zhe Ang</title><meta name="description" content="I like making visual and interactive stories and explorables." data-svelte="svelte-t0dx23"><meta name="author" content="Yi Zhe Ang" data-svelte="svelte-t0dx23"><meta name="news_keywords" content="web design, data science, data visualization, machine learning" data-svelte="svelte-t0dx23"><meta property="og:title" content="Yi Zhe Ang" data-svelte="svelte-t0dx23"><meta property="og:site_name" content="Yi Zhe Ang" data-svelte="svelte-t0dx23"><meta property="og:url" content="https://yizhe-ang.github.io/" data-svelte="svelte-t0dx23"><meta property="og:description" content="I like making visual and interactive stories and explorables." data-svelte="svelte-t0dx23"><meta property="og:type" content="article" data-svelte="svelte-t0dx23"><meta property="og:locale" content="en_US" data-svelte="svelte-t0dx23"><meta property="og:image" content="https://yizhe-ang.github.io/social.png" data-svelte="svelte-t0dx23"><meta name="twitter:card" content="summary_large_image" data-svelte="svelte-t0dx23"><meta name="twitter:site" content="https://yizhe-ang.github.io/" data-svelte="svelte-t0dx23"><meta name="twitter:creator" content="@yizhe_ang" data-svelte="svelte-t0dx23"><meta name="twitter:title" content="Yi Zhe Ang" data-svelte="svelte-t0dx23"><meta name="twitter:description" content="I like making visual and interactive stories and explorables." data-svelte="svelte-t0dx23"><meta name="twitter:image:src" content="https://yizhe-ang.github.io/social.png" data-svelte="svelte-t0dx23"><meta name="robots" content="max-image-preview:large" data-svelte="svelte-t0dx23"><link rel="canonical" href="https://yizhe-ang.github.io/" data-svelte="svelte-t0dx23"><link rel="preload" href="/fonts/formadjrdisplay-regular-webfont.woff2" as="font" type="font/woff2" crossorigin data-svelte="svelte-t0dx23"><link rel="preload" href="/fonts/formadjrdisplay-bold-webfont.woff2" as="font" type="font/woff2" crossorigin data-svelte="svelte-t0dx23"><link rel="preload" href="/fonts/formadjrdeck-regular-webfont.woff2" as="font" type="font/woff2" crossorigin data-svelte="svelte-t0dx23">
+	<link rel="stylesheet" href="/_app/immutable/assets/index-1c770381.css">
 	</head>
 
 	<body>
@@ -20,10 +23,7 @@
 
 
 
-
 <div class="wrapper svelte-10n4xd6">
-
-
 
 
 
@@ -40,203 +40,191 @@
 			<br><span id="stories" class="stories em-2 svelte-na1j4a">stories</span>
 			and <span id="explorables" class="explorables em-2 svelte-na1j4a">explorables</span>.
 			
-			<span id="socials" class="socials svelte-na1j4a"><a href="mailto:ang.yizhe@u.nus.edu" target="_blank" rel="noopener noreferrer" class="svelte-xjhbs4"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--color-gray-400)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-mail svelte-5x9y9o" style="width: 1.75rem; height: 1.75rem; transform: rotate(0deg);"><g><!-- HTML_TAG_START --><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline><!-- HTML_TAG_END --></g></svg>
-  <div class="visually-hidden svelte-d90an4">Email</div>
+			<span id="socials" class="socials svelte-na1j4a"><a href="mailto:ang.yizhe@u.nus.edu" target="_blank" rel="noopener noreferrer" class="svelte-xjhbs4"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="svelte-quve7k" style="width: 1.75rem; height: 1.75rem;"><!-- HTML_TAG_START --><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline><!-- HTML_TAG_END --></svg>
+  <span class="visually-hidden svelte-d90an4">Email</span>
 </a>
-				<a href="https://twitter.com/yizhe_ang" target="_blank" rel="noopener noreferrer" class="svelte-xjhbs4"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--color-gray-400)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-twitter svelte-5x9y9o" style="width: 1.75rem; height: 1.75rem; transform: rotate(0deg);"><g><!-- HTML_TAG_START --><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path><!-- HTML_TAG_END --></g></svg>
-  <div class="visually-hidden svelte-d90an4">Twitter</div>
+				<a href="https://twitter.com/yizhe_ang" target="_blank" rel="noopener noreferrer" class="svelte-xjhbs4"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="svelte-quve7k" style="width: 1.75rem; height: 1.75rem;"><!-- HTML_TAG_START --><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path><!-- HTML_TAG_END --></svg>
+  <span class="visually-hidden svelte-d90an4">Twitter</span>
 </a>
-				<a href="https://www.linkedin.com/in/yizhe-ang/" target="_blank" rel="noopener noreferrer" class="svelte-xjhbs4"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--color-gray-400)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-linkedin svelte-5x9y9o" style="width: 1.75rem; height: 1.75rem; transform: rotate(0deg);"><g><!-- HTML_TAG_START --><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle><!-- HTML_TAG_END --></g></svg>
-  <div class="visually-hidden svelte-d90an4">Linkedin</div>
+				<a href="https://www.linkedin.com/in/yizhe-ang/" target="_blank" rel="noopener noreferrer" class="svelte-xjhbs4"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="svelte-quve7k" style="width: 1.75rem; height: 1.75rem;"><!-- HTML_TAG_START --><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle><!-- HTML_TAG_END --></svg>
+  <span class="visually-hidden svelte-d90an4">Linkedin</span>
 </a>
-				<a href="https://github.com/yizhe-ang" target="_blank" rel="noopener noreferrer" class="svelte-xjhbs4"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--color-gray-400)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-github svelte-5x9y9o" style="width: 1.75rem; height: 1.75rem; transform: rotate(0deg);"><g><!-- HTML_TAG_START --><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path><!-- HTML_TAG_END --></g></svg>
-  <div class="visually-hidden svelte-d90an4">Github</div>
+				<a href="https://github.com/yizhe-ang" target="_blank" rel="noopener noreferrer" class="svelte-xjhbs4"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="svelte-quve7k" style="width: 1.75rem; height: 1.75rem;"><!-- HTML_TAG_START --><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path><!-- HTML_TAG_END --></svg>
+  <span class="visually-hidden svelte-d90an4">Github</span>
 </a></span></p></div>
 	<div id="grid-pattern" class="svelte-174pxr3"></div>
 	<div id="gradient" class="svelte-8k9i6r"></div>
 </header>
-	<main><section class="works svelte-ft79wg" id="portfolio">
-	<div id="title-portfolio" class="title-wrapper svelte-ft79wg"><h2 class="svelte-ft79wg">portfolio</h2></div>
-	<div id="scroller" class="horizontal-media-scroller svelte-ft79wg">
-		<div class="card-wrapper svelte-ft79wg"><article class="svelte-19jf779"><div class="metadata-wrapper svelte-19jf779">
-		<div class="date svelte-19jf779">
+	<main><section class="works svelte-1v8slm2" id="portfolio">
+	<div class="title-wrapper svelte-1v8slm2"><h2 class="svelte-1v8slm2">portfolio</h2></div>
+	<div class="horizontal-media-scroller svelte-1v8slm2">
+		<div class="card-wrapper svelte-1v8slm2"><article class="svelte-1hw1zwu"><div class="metadata-wrapper svelte-1hw1zwu">
+		<div class="date svelte-1hw1zwu">
 			Aug 2026</div>
-		<div class="tags-wrapper"><div class="tag svelte-19jf779">data story</div></div></div>
-	
-	<a href="https://vis.csh.ac.at/whosenamecomesup/" target="_blank" rel="noopener"><div class="img-wrapper svelte-19jf779"><img src="/imgs/bg-25.webp" alt="Preview image of the work &quot;Whose Name Comes Up?: How fair are AI expert recommendations?&quot;" loading="lazy" class="svelte-19jf779"></div>
-		<div class="title svelte-19jf779"><h3 class="svelte-19jf779">Whose Name Comes Up?</h3>
-			<h4 class="svelte-19jf779">How fair are AI expert recommendations?</h4></div></a>
-	<div class="details svelte-19jf779"><div class="comments svelte-19jf779"><!-- HTML_TAG_START -->with <a href="https://csh.ac.at/visuals/" target="_blank" rel="noopener noreferrer">Complexity Science Hub</a><!-- HTML_TAG_END --></div>
+		<div class="tags-wrapper"><div class="tag svelte-1hw1zwu">data story</div></div></div>
+	<a href="https://vis.csh.ac.at/whosenamecomesup/" target="_blank" rel="noopener"><div class="img-wrapper svelte-1hw1zwu"><img src="/imgs/bg-25.webp" alt="Preview image of the work &quot;Whose Name Comes Up?: How fair are AI expert recommendations?&quot;" loading="eager" class="svelte-1hw1zwu"></div>
+		<div class="title svelte-1hw1zwu"><h3 class="svelte-1hw1zwu">Whose Name Comes Up?</h3>
+			<h4 class="svelte-1hw1zwu">How fair are AI expert recommendations?</h4></div></a>
+	<div class="details svelte-1hw1zwu"><div class="comments svelte-1hw1zwu"><!-- HTML_TAG_START -->with <a href="https://csh.ac.at/visuals/" target="_blank" rel="noopener noreferrer">Complexity Science Hub</a><!-- HTML_TAG_END --></div>
 		
 		
 		</div>
 </article>
-			</div><div class="card-wrapper svelte-ft79wg"><article class="svelte-19jf779"><div class="metadata-wrapper svelte-19jf779">
-		<div class="date svelte-19jf779">
+			</div><div class="card-wrapper svelte-1v8slm2" style="--i: 1;"><article class="svelte-1hw1zwu"><div class="metadata-wrapper svelte-1hw1zwu">
+		<div class="date svelte-1hw1zwu">
 			Jan 2026</div>
-		<div class="tags-wrapper"><div class="tag svelte-19jf779">visual story</div></div></div>
-	
-	<a href="https://altcarbon.com/eli5/enhanced-rock-weathering-2" target="_blank" rel="noopener"><div class="img-wrapper svelte-19jf779"><img src="/imgs/bg-21.webp" alt="Preview image of the work &quot;Science of Enhanced Rock Weathering: From the field to the lab: decoding the science of CO₂ removal&quot;" loading="lazy" class="svelte-19jf779"></div>
-		<div class="title svelte-19jf779"><h3 class="svelte-19jf779">Science of Enhanced Rock Weathering</h3>
-			<h4 class="svelte-19jf779">From the field to the lab: decoding the science of CO₂ removal</h4></div></a>
-	<div class="details svelte-19jf779"><div class="comments svelte-19jf779"><!-- HTML_TAG_START -->with <a href="https://altcarbon.com/" target="_blank" rel="noopener noreferrer">Alt Carbon</a><!-- HTML_TAG_END --></div>
+		<div class="tags-wrapper"><div class="tag svelte-1hw1zwu">visual story</div></div></div>
+	<a href="https://altcarbon.com/eli5/enhanced-rock-weathering-2" target="_blank" rel="noopener"><div class="img-wrapper svelte-1hw1zwu"><img src="/imgs/bg-21.webp" alt="Preview image of the work &quot;Science of Enhanced Rock Weathering: From the field to the lab: decoding the science of CO₂ removal&quot;" loading="eager" class="svelte-1hw1zwu"></div>
+		<div class="title svelte-1hw1zwu"><h3 class="svelte-1hw1zwu">Science of Enhanced Rock Weathering</h3>
+			<h4 class="svelte-1hw1zwu">From the field to the lab: decoding the science of CO₂ removal</h4></div></a>
+	<div class="details svelte-1hw1zwu"><div class="comments svelte-1hw1zwu"><!-- HTML_TAG_START -->with <a href="https://altcarbon.com/" target="_blank" rel="noopener noreferrer">Alt Carbon</a><!-- HTML_TAG_END --></div>
 		
 		
 		</div>
 </article>
-			</div><div class="card-wrapper svelte-ft79wg"><article class="svelte-19jf779"><div class="metadata-wrapper svelte-19jf779">
-		<div class="date svelte-19jf779">
+			</div><div class="card-wrapper svelte-1v8slm2" style="--i: 2;"><article class="svelte-1hw1zwu"><div class="metadata-wrapper svelte-1hw1zwu">
+		<div class="date svelte-1hw1zwu">
 			Dec 2024</div>
-		<div class="tags-wrapper"><div class="tag svelte-19jf779">visual story</div></div></div>
-	
-	<a href="https://multimedia.scmp.com/infographics/news/world/article/3292066/drone-shows/" target="_blank" rel="noopener"><div class="img-wrapper svelte-19jf779"><img src="/imgs/bg-19.webp" alt="Preview image of the work &quot;The Sky as a Canvas: The artistry and science of drone shows&quot;" loading="lazy" class="svelte-19jf779"></div>
-		<div class="title svelte-19jf779"><h3 class="svelte-19jf779">The Sky as a Canvas</h3>
-			<h4 class="svelte-19jf779">The artistry and science of drone shows</h4></div></a>
-	<div class="details svelte-19jf779"><div class="comments svelte-19jf779"><!-- HTML_TAG_START -->with <a href="https://www.scmp.com/infographic/" target="_blank" rel="noopener noreferrer">South China Morning Post</a><!-- HTML_TAG_END --></div>
-		<div class="award svelte-19jf779"><span class="award-icon svelte-19jf779"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-icon lucide lucide-award "><circle cx="12" cy="8" r="6"></circle>
+		<div class="tags-wrapper"><div class="tag svelte-1hw1zwu">visual story</div></div></div>
+	<a href="https://multimedia.scmp.com/infographics/news/world/article/3292066/drone-shows/" target="_blank" rel="noopener"><div class="img-wrapper svelte-1hw1zwu"><img src="/imgs/bg-19.webp" alt="Preview image of the work &quot;The Sky as a Canvas: The artistry and science of drone shows&quot;" loading="eager" class="svelte-1hw1zwu"></div>
+		<div class="title svelte-1hw1zwu"><h3 class="svelte-1hw1zwu">The Sky as a Canvas</h3>
+			<h4 class="svelte-1hw1zwu">The artistry and science of drone shows</h4></div></a>
+	<div class="details svelte-1hw1zwu"><div class="comments svelte-1hw1zwu"><!-- HTML_TAG_START -->with <a href="https://www.scmp.com/infographic/" target="_blank" rel="noopener noreferrer">South China Morning Post</a><!-- HTML_TAG_END --></div>
+		<div class="award svelte-1hw1zwu"><span class="award-icon svelte-1hw1zwu"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-icon lucide lucide-award "><circle cx="12" cy="8" r="6"></circle>
   <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
   </svg></span>
 				<!-- HTML_TAG_START --><b>6 Bronzes</b> at <a href="https://airtable.com/appiN89fFgbchQOjp/shrYjApStRUnsHHNL/tblQwasMCdptn7RaK/viwJzbvCKXQjjdKDL/recJWBzrqCmTFJz8M?viewControls=on" target="_blank" rel="noopener noreferrer">SND '25</a><!-- HTML_TAG_END --></div>
 		
 		</div>
 </article>
-			</div><div class="card-wrapper svelte-ft79wg"><article class="svelte-19jf779"><div class="metadata-wrapper svelte-19jf779">
-		<div class="date svelte-19jf779">
+			</div><div class="card-wrapper svelte-1v8slm2" style="--i: 3;"><article class="svelte-1hw1zwu"><div class="metadata-wrapper svelte-1hw1zwu">
+		<div class="date svelte-1hw1zwu">
 			Aug 2023</div>
-		<div class="tags-wrapper"><div class="tag svelte-19jf779">data science</div><div class="tag svelte-19jf779"> explorable</div></div></div>
-	
-	<a href="https://yizhe-ang.github.io/matrix-explorable/" target="_blank" rel="noopener"><div class="img-wrapper svelte-19jf779"><img src="/imgs/bg-13.webp" alt="Preview image of the work &quot;The Matrix Arcade: A Visual Explorable of Matrix Transformations&quot;" loading="lazy" class="svelte-19jf779"></div>
-		<div class="title svelte-19jf779"><h3 class="svelte-19jf779">The Matrix Arcade</h3>
-			<h4 class="svelte-19jf779">A Visual Explorable of Matrix Transformations</h4></div></a>
-	<div class="details svelte-19jf779">
-		<div class="award svelte-19jf779"><span class="award-icon svelte-19jf779"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-icon lucide lucide-award "><circle cx="12" cy="8" r="6"></circle>
+		<div class="tags-wrapper"><div class="tag svelte-1hw1zwu">data science</div><div class="tag svelte-1hw1zwu"> explorable</div></div></div>
+	<a href="https://yizhe-ang.github.io/matrix-explorable/" target="_blank" rel="noopener"><div class="img-wrapper svelte-1hw1zwu"><img src="/imgs/bg-13.webp" alt="Preview image of the work &quot;The Matrix Arcade: A Visual Explorable of Matrix Transformations&quot;" loading="lazy" class="svelte-1hw1zwu"></div>
+		<div class="title svelte-1hw1zwu"><h3 class="svelte-1hw1zwu">The Matrix Arcade</h3>
+			<h4 class="svelte-1hw1zwu">A Visual Explorable of Matrix Transformations</h4></div></a>
+	<div class="details svelte-1hw1zwu">
+		<div class="award svelte-1hw1zwu"><span class="award-icon svelte-1hw1zwu"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-icon lucide lucide-award "><circle cx="12" cy="8" r="6"></circle>
   <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
   </svg></span>
 				<!-- HTML_TAG_START --><b>Honorable Mention</b> in 3Blue1Brown's <a href="https://youtu.be/6a1fLEToyvU?si=aiQzWOBkJPHByHqi&t=349" target="_blank" rel="noopener noreferrer">SoME3</a><!-- HTML_TAG_END --></div>
-		<div class="award svelte-19jf779"><span class="award-icon svelte-19jf779"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-icon lucide lucide-award "><circle cx="12" cy="8" r="6"></circle>
+		<div class="award svelte-1hw1zwu"><span class="award-icon svelte-1hw1zwu"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-icon lucide lucide-award "><circle cx="12" cy="8" r="6"></circle>
   <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
   </svg></span>
 				<!-- HTML_TAG_START --><b>Honorable Mention</b> in <a href="https://pudding.cool/pudding-cup/" target="_blank" rel="noopener noreferrer">The Pudding Cup '23</a><!-- HTML_TAG_END --></div>
-		<div class="award svelte-19jf779"><span class="award-icon svelte-19jf779"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-icon lucide lucide-award "><circle cx="12" cy="8" r="6"></circle>
+		<div class="award svelte-1hw1zwu"><span class="award-icon svelte-1hw1zwu"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-icon lucide lucide-award "><circle cx="12" cy="8" r="6"></circle>
   <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
   </svg></span>
 				<!-- HTML_TAG_START -->Accepted to <a href="https://visxai.io/" target="_blank" rel="noopener noreferrer">VISxAI '24</a><!-- HTML_TAG_END --></div></div>
 </article>
-			</div><div class="card-wrapper svelte-ft79wg"><article class="svelte-19jf779"><div class="metadata-wrapper svelte-19jf779">
-		<div class="date svelte-19jf779">
+			</div><div class="card-wrapper svelte-1v8slm2" style="--i: 4;"><article class="svelte-1hw1zwu"><div class="metadata-wrapper svelte-1hw1zwu">
+		<div class="date svelte-1hw1zwu">
 			Jul 2022</div>
-		<div class="tags-wrapper"><div class="tag svelte-19jf779">data science</div><div class="tag svelte-19jf779"> explorable</div></div></div>
-	
-	<a href="https://k-means-explorable.vercel.app/" target="_blank" rel="noopener"><div class="img-wrapper svelte-19jf779"><img src="/imgs/bg-7.webp" alt="Preview image of the work &quot;K-Means Clustering: An Explorable Explainer&quot;" loading="lazy" class="svelte-19jf779"></div>
-		<div class="title svelte-19jf779"><h3 class="svelte-19jf779">K-Means Clustering</h3>
-			<h4 class="svelte-19jf779">An Explorable Explainer</h4></div></a>
-	<div class="details svelte-19jf779">
-		<div class="award svelte-19jf779"><span class="award-icon svelte-19jf779"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-icon lucide lucide-award "><circle cx="12" cy="8" r="6"></circle>
+		<div class="tags-wrapper"><div class="tag svelte-1hw1zwu">data science</div><div class="tag svelte-1hw1zwu"> explorable</div></div></div>
+	<a href="https://k-means-explorable.vercel.app/" target="_blank" rel="noopener"><div class="img-wrapper svelte-1hw1zwu"><img src="/imgs/bg-7.webp" alt="Preview image of the work &quot;K-Means Clustering: An Explorable Explainer&quot;" loading="lazy" class="svelte-1hw1zwu"></div>
+		<div class="title svelte-1hw1zwu"><h3 class="svelte-1hw1zwu">K-Means Clustering</h3>
+			<h4 class="svelte-1hw1zwu">An Explorable Explainer</h4></div></a>
+	<div class="details svelte-1hw1zwu">
+		<div class="award svelte-1hw1zwu"><span class="award-icon svelte-1hw1zwu"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-icon lucide lucide-award "><circle cx="12" cy="8" r="6"></circle>
   <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
   </svg></span>
 				<!-- HTML_TAG_START -->Awarded <b>Silver</b> in <a href="https://www.informationisbeautifulawards.com/showcase/5767-k-means-clustering-an-explorable-explainer" target="_blank" rel="noopener noreferrer">IIB Awards '22</a><!-- HTML_TAG_END --></div>
-		<div class="award svelte-19jf779"><span class="award-icon svelte-19jf779"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-icon lucide lucide-award "><circle cx="12" cy="8" r="6"></circle>
+		<div class="award svelte-1hw1zwu"><span class="award-icon svelte-1hw1zwu"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-icon lucide lucide-award "><circle cx="12" cy="8" r="6"></circle>
   <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
   </svg></span>
 				<!-- HTML_TAG_START --><b>Winner</b> of <a href="https://pudding.cool/pudding-cup/" target="_blank" rel="noopener noreferrer">The Pudding Cup '22</a><!-- HTML_TAG_END --></div>
-		<div class="award svelte-19jf779"><span class="award-icon svelte-19jf779"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-icon lucide lucide-award "><circle cx="12" cy="8" r="6"></circle>
+		<div class="award svelte-1hw1zwu"><span class="award-icon svelte-1hw1zwu"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-icon lucide lucide-award "><circle cx="12" cy="8" r="6"></circle>
   <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
   </svg></span>
 				<!-- HTML_TAG_START -->Awarded <b>Best Submmision</b> in <a href="https://visxai.io/" target="_blank" rel="noopener noreferrer">VISxAI '22</a><!-- HTML_TAG_END --></div></div>
 </article>
-			</div><div class="card-wrapper svelte-ft79wg"><article class="svelte-19jf779"><div class="metadata-wrapper svelte-19jf779">
-		<div class="date svelte-19jf779">
+			</div><div class="card-wrapper svelte-1v8slm2" style="--i: 5;"><article class="svelte-1hw1zwu"><div class="metadata-wrapper svelte-1hw1zwu">
+		<div class="date svelte-1hw1zwu">
 			Mar 2023</div>
-		<div class="tags-wrapper"><div class="tag svelte-19jf779">data story</div></div></div>
-	
-	<a href="https://www.straitstimes.com/multimedia/graphics/2023/03/singapore-getting-hotter-temperature-data/index.html" target="_blank" rel="noopener"><div class="img-wrapper svelte-19jf779"><img src="/imgs/bg-11.webp" alt="Preview image of the work &quot;Sleepless in Singapore?: &quot;" loading="lazy" class="svelte-19jf779"></div>
-		<div class="title svelte-19jf779"><h3 class="svelte-19jf779">Sleepless in Singapore?</h3>
-			<h4 class="svelte-19jf779"></h4></div></a>
-	<div class="details svelte-19jf779"><div class="comments svelte-19jf779"><!-- HTML_TAG_START -->with <a href="https://www.straitstimes.com/multimedia/graphics" target="_blank" rel="noopener noreferrer">The Straits Times</a><!-- HTML_TAG_END --></div>
-		<div class="award svelte-19jf779"><span class="award-icon svelte-19jf779"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-icon lucide lucide-award "><circle cx="12" cy="8" r="6"></circle>
+		<div class="tags-wrapper"><div class="tag svelte-1hw1zwu">data story</div></div></div>
+	<a href="https://www.straitstimes.com/multimedia/graphics/2023/03/singapore-getting-hotter-temperature-data/index.html" target="_blank" rel="noopener"><div class="img-wrapper svelte-1hw1zwu"><img src="/imgs/bg-11.webp" alt="Preview image of the work &quot;Sleepless in Singapore?: &quot;" loading="lazy" class="svelte-1hw1zwu"></div>
+		<div class="title svelte-1hw1zwu"><h3 class="svelte-1hw1zwu">Sleepless in Singapore?</h3>
+			<h4 class="svelte-1hw1zwu"></h4></div></a>
+	<div class="details svelte-1hw1zwu"><div class="comments svelte-1hw1zwu"><!-- HTML_TAG_START -->with <a href="https://www.straitstimes.com/multimedia/graphics" target="_blank" rel="noopener noreferrer">The Straits Times</a><!-- HTML_TAG_END --></div>
+		<div class="award svelte-1hw1zwu"><span class="award-icon svelte-1hw1zwu"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-icon lucide lucide-award "><circle cx="12" cy="8" r="6"></circle>
   <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
   </svg></span>
 				<!-- HTML_TAG_START --><b>Gold</b> at the <a href="https://wan-ifra.org/2024/04/digital-media-awards-asia-2024-sph-media-emerge-as-the-biggest-winner/" target="_blank" rel="noopener noreferrer">Digital Media Awards Asia '24</a><!-- HTML_TAG_END --></div>
-		<div class="award svelte-19jf779"><span class="award-icon svelte-19jf779"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-icon lucide lucide-award "><circle cx="12" cy="8" r="6"></circle>
+		<div class="award svelte-1hw1zwu"><span class="award-icon svelte-1hw1zwu"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-icon lucide lucide-award "><circle cx="12" cy="8" r="6"></circle>
   <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
   </svg></span>
 				<!-- HTML_TAG_START --><b>Bronze</b> at <a href="https://airtable.com/app90oaiea9w9Ifs0/shrqS5E9H6RczquMx/tblTVjYfVaL7icVKX/viwSu3r015awz5qWK/recq0oe3qVTkzG0mt?backgroundColor=gray&viewControls=on" target="_blank" rel="noopener noreferrer">SND '24</a><!-- HTML_TAG_END --></div>
 		</div>
 </article>
-			</div><div class="card-wrapper svelte-ft79wg"><article class="svelte-19jf779"><div class="metadata-wrapper svelte-19jf779">
-		<div class="date svelte-19jf779">
+			</div><div class="card-wrapper svelte-1v8slm2" style="--i: 5;"><article class="svelte-1hw1zwu"><div class="metadata-wrapper svelte-1hw1zwu">
+		<div class="date svelte-1hw1zwu">
 			Jul 2024</div>
-		<div class="tags-wrapper"><div class="tag svelte-19jf779">data dashboard</div></div></div>
-	
-	<a href="https://www.guttmacher.org/monthly-abortion-provision-study" target="_blank" rel="noopener"><div class="img-wrapper svelte-19jf779"><img src="/imgs/bg-24.webp" alt="Preview image of the work &quot;Monthly Abortion Provision Study: US Abortion Data Dashboard&quot;" loading="lazy" class="svelte-19jf779"></div>
-		<div class="title svelte-19jf779"><h3 class="svelte-19jf779">Monthly Abortion Provision Study</h3>
-			<h4 class="svelte-19jf779">US Abortion Data Dashboard</h4></div></a>
-	<div class="details svelte-19jf779"><div class="comments svelte-19jf779"><!-- HTML_TAG_START -->with <a href="https://polygraph.cool/" target="_blank" rel="noopener noreferrer">Polygraph</a><!-- HTML_TAG_END --></div>
+		<div class="tags-wrapper"><div class="tag svelte-1hw1zwu">data dashboard</div></div></div>
+	<a href="https://www.guttmacher.org/monthly-abortion-provision-study" target="_blank" rel="noopener"><div class="img-wrapper svelte-1hw1zwu"><img src="/imgs/bg-24.webp" alt="Preview image of the work &quot;Monthly Abortion Provision Study: US Abortion Data Dashboard&quot;" loading="lazy" class="svelte-1hw1zwu"></div>
+		<div class="title svelte-1hw1zwu"><h3 class="svelte-1hw1zwu">Monthly Abortion Provision Study</h3>
+			<h4 class="svelte-1hw1zwu">US Abortion Data Dashboard</h4></div></a>
+	<div class="details svelte-1hw1zwu"><div class="comments svelte-1hw1zwu"><!-- HTML_TAG_START -->with <a href="https://polygraph.cool/" target="_blank" rel="noopener noreferrer">Polygraph</a><!-- HTML_TAG_END --></div>
 		
 		
 		</div>
 </article>
-			</div><div class="card-wrapper svelte-ft79wg"><article class="svelte-19jf779"><div class="metadata-wrapper svelte-19jf779">
-		<div class="date svelte-19jf779">
+			</div><div class="card-wrapper svelte-1v8slm2" style="--i: 5;"><article class="svelte-1hw1zwu"><div class="metadata-wrapper svelte-1hw1zwu">
+		<div class="date svelte-1hw1zwu">
 			Oct 2022</div>
-		<div class="tags-wrapper"><div class="tag svelte-19jf779">data story</div></div></div>
-	
-	<a href="https://mokshadata.studio/projects/asphalt-art/" target="_blank" rel="noopener"><div class="img-wrapper svelte-19jf779"><img src="/imgs/bg-8.webp" alt="Preview image of the work &quot;Painting Attention: How Asphalt Art Makes Roads Safer&quot;" loading="lazy" class="svelte-19jf779"></div>
-		<div class="title svelte-19jf779"><h3 class="svelte-19jf779">Painting Attention</h3>
-			<h4 class="svelte-19jf779">How Asphalt Art Makes Roads Safer</h4></div></a>
-	<div class="details svelte-19jf779"><div class="comments svelte-19jf779"><!-- HTML_TAG_START -->with <a href="https://mokshadata.studio/" target="_blank" rel="noopener noreferrer">Moksha Data Studio</a><!-- HTML_TAG_END --></div>
+		<div class="tags-wrapper"><div class="tag svelte-1hw1zwu">data story</div></div></div>
+	<a href="https://mokshadata.studio/projects/asphalt-art/" target="_blank" rel="noopener"><div class="img-wrapper svelte-1hw1zwu"><img src="/imgs/bg-8.webp" alt="Preview image of the work &quot;Painting Attention: How Asphalt Art Makes Roads Safer&quot;" loading="lazy" class="svelte-1hw1zwu"></div>
+		<div class="title svelte-1hw1zwu"><h3 class="svelte-1hw1zwu">Painting Attention</h3>
+			<h4 class="svelte-1hw1zwu">How Asphalt Art Makes Roads Safer</h4></div></a>
+	<div class="details svelte-1hw1zwu"><div class="comments svelte-1hw1zwu"><!-- HTML_TAG_START -->with <a href="https://mokshadata.studio/" target="_blank" rel="noopener noreferrer">Moksha Data Studio</a><!-- HTML_TAG_END --></div>
 		
 		
 		</div>
 </article>
-			</div><div class="card-wrapper svelte-ft79wg"><article class="svelte-19jf779"><div class="metadata-wrapper svelte-19jf779">
-		<div class="date svelte-19jf779">
+			</div><div class="card-wrapper svelte-1v8slm2" style="--i: 5;"><article class="svelte-1hw1zwu"><div class="metadata-wrapper svelte-1hw1zwu">
+		<div class="date svelte-1hw1zwu">
 			WIP</div>
-		<div class="tags-wrapper"><div class="tag svelte-19jf779">data story</div></div></div>
-	
-	<a href="https://parliament-represent-vis.vercel.app/" target="_blank" rel="noopener"><div class="img-wrapper svelte-19jf779"><img src="/imgs/bg-6.webp" alt="Preview image of the work &quot;Reaching for Venus: Exploring Female Representation in Parliaments around the World and Singapore&quot;" loading="lazy" class="svelte-19jf779"></div>
-		<div class="title svelte-19jf779"><h3 class="svelte-19jf779">Reaching for Venus</h3>
-			<h4 class="svelte-19jf779">Exploring Female Representation in Parliaments around the World and Singapore</h4></div></a>
-	<div class="details svelte-19jf779">
+		<div class="tags-wrapper"><div class="tag svelte-1hw1zwu">data story</div></div></div>
+	<a href="https://parliament-represent-vis.vercel.app/" target="_blank" rel="noopener"><div class="img-wrapper svelte-1hw1zwu"><img src="/imgs/bg-6.webp" alt="Preview image of the work &quot;Reaching for Venus: Exploring Female Representation in Parliaments around the World and Singapore&quot;" loading="lazy" class="svelte-1hw1zwu"></div>
+		<div class="title svelte-1hw1zwu"><h3 class="svelte-1hw1zwu">Reaching for Venus</h3>
+			<h4 class="svelte-1hw1zwu">Exploring Female Representation in Parliaments around the World and Singapore</h4></div></a>
+	<div class="details svelte-1hw1zwu">
 		
 		
 		</div>
 </article>
-			</div><div class="card-wrapper svelte-ft79wg"><article class="svelte-19jf779"><div class="metadata-wrapper svelte-19jf779">
-		<div class="date svelte-19jf779">
+			</div><div class="card-wrapper svelte-1v8slm2" style="--i: 5;"><article class="svelte-1hw1zwu"><div class="metadata-wrapper svelte-1hw1zwu">
+		<div class="date svelte-1hw1zwu">
 			Aug 2018</div>
-		<div class="tags-wrapper"><div class="tag svelte-19jf779">data story</div></div></div>
-	
-	<a href="https://yizhe-ang.github.io/defenders-of-old/" target="_blank" rel="noopener"><div class="img-wrapper svelte-19jf779"><img src="/imgs/bg-3.webp" alt="Preview image of the work &quot;Defenders of Old: Exploring the most decorated players of Dota 2&quot;" loading="lazy" class="svelte-19jf779"></div>
-		<div class="title svelte-19jf779"><h3 class="svelte-19jf779">Defenders of Old</h3>
-			<h4 class="svelte-19jf779">Exploring the most decorated players of Dota 2</h4></div></a>
-	<div class="details svelte-19jf779">
+		<div class="tags-wrapper"><div class="tag svelte-1hw1zwu">data story</div></div></div>
+	<a href="https://yizhe-ang.github.io/defenders-of-old/" target="_blank" rel="noopener"><div class="img-wrapper svelte-1hw1zwu"><img src="/imgs/bg-3.webp" alt="Preview image of the work &quot;Defenders of Old: Exploring the most decorated players of Dota 2&quot;" loading="lazy" class="svelte-1hw1zwu"></div>
+		<div class="title svelte-1hw1zwu"><h3 class="svelte-1hw1zwu">Defenders of Old</h3>
+			<h4 class="svelte-1hw1zwu">Exploring the most decorated players of Dota 2</h4></div></a>
+	<div class="details svelte-1hw1zwu">
 		
 		
 		</div>
 </article>
-			</div><div class="card-wrapper svelte-ft79wg"><article class="svelte-19jf779"><div class="metadata-wrapper svelte-19jf779">
-		<div class="date svelte-19jf779">
+			</div><div class="card-wrapper svelte-1v8slm2" style="--i: 5;"><article class="svelte-1hw1zwu"><div class="metadata-wrapper svelte-1hw1zwu">
+		<div class="date svelte-1hw1zwu">
 			Oct 2017</div>
-		<div class="tags-wrapper"><div class="tag svelte-19jf779">data story</div></div></div>
-	
-	<a href="https://yizhe-ang.github.io/meta-game/" target="_blank" rel="noopener"><div class="img-wrapper svelte-19jf779"><img src="/imgs/bg-2.webp" alt="Preview image of the work &quot;the Metagame: Figuring out what IceFrog is up to&quot;" loading="lazy" class="svelte-19jf779"></div>
-		<div class="title svelte-19jf779"><h3 class="svelte-19jf779">the Metagame</h3>
-			<h4 class="svelte-19jf779">Figuring out what IceFrog is up to</h4></div></a>
-	<div class="details svelte-19jf779">
+		<div class="tags-wrapper"><div class="tag svelte-1hw1zwu">data story</div></div></div>
+	<a href="https://yizhe-ang.github.io/meta-game/" target="_blank" rel="noopener"><div class="img-wrapper svelte-1hw1zwu"><img src="/imgs/bg-2.webp" alt="Preview image of the work &quot;the Metagame: Figuring out what IceFrog is up to&quot;" loading="lazy" class="svelte-1hw1zwu"></div>
+		<div class="title svelte-1hw1zwu"><h3 class="svelte-1hw1zwu">the Metagame</h3>
+			<h4 class="svelte-1hw1zwu">Figuring out what IceFrog is up to</h4></div></a>
+	<div class="details svelte-1hw1zwu">
 		
 		
 		</div>
 </article>
-			</div><div class="card-wrapper svelte-ft79wg"><article class="svelte-19jf779"><div class="metadata-wrapper svelte-19jf779">
-		<div class="date svelte-19jf779">
+			</div><div class="card-wrapper svelte-1v8slm2" style="--i: 5;"><article class="svelte-1hw1zwu"><div class="metadata-wrapper svelte-1hw1zwu">
+		<div class="date svelte-1hw1zwu">
 			Sep 2017</div>
-		<div class="tags-wrapper"><div class="tag svelte-19jf779">explorable</div></div></div>
-	
-	<a href="https://yizhe-ang.github.io/hold-your-zebras/" target="_blank" rel="noopener"><div class="img-wrapper svelte-19jf779"><img src="/imgs/bg-1.webp" alt="Preview image of the work &quot;Hold your zebras: Visualizing the Base Rate Fallacy&quot;" loading="lazy" class="svelte-19jf779"></div>
-		<div class="title svelte-19jf779"><h3 class="svelte-19jf779">Hold your zebras</h3>
-			<h4 class="svelte-19jf779">Visualizing the Base Rate Fallacy</h4></div></a>
-	<div class="details svelte-19jf779">
+		<div class="tags-wrapper"><div class="tag svelte-1hw1zwu">explorable</div></div></div>
+	<a href="https://yizhe-ang.github.io/hold-your-zebras/" target="_blank" rel="noopener"><div class="img-wrapper svelte-1hw1zwu"><img src="/imgs/bg-1.webp" alt="Preview image of the work &quot;Hold your zebras: Visualizing the Base Rate Fallacy&quot;" loading="lazy" class="svelte-1hw1zwu"></div>
+		<div class="title svelte-1hw1zwu"><h3 class="svelte-1hw1zwu">Hold your zebras</h3>
+			<h4 class="svelte-1hw1zwu">Visualizing the Base Rate Fallacy</h4></div></a>
+	<div class="details svelte-1hw1zwu">
 		
 		
 		</div>
@@ -244,216 +232,195 @@
 			</div></div>
 </section>
 		<div class="svelte-s74ji1" style="height: 16px;"></div>
-		<section class="works svelte-ft79wg" id="sketches">
-	<div id="title-portfolio" class="title-wrapper svelte-ft79wg"><h2 class="svelte-ft79wg">sketches</h2></div>
-	<div id="scroller" class="horizontal-media-scroller svelte-ft79wg">
-		<div class="card-wrapper svelte-ft79wg"><article class="svelte-19jf779"><div class="metadata-wrapper svelte-19jf779">
-		<div class="date svelte-19jf779">
-			Nov 2026</div>
-		<div class="tags-wrapper"><div class="tag svelte-19jf779">data story</div></div></div>
-	
-	<a href="https://vis.csh.ac.at/remittances-and-disasters/" target="_blank" rel="noopener"><div class="img-wrapper svelte-19jf779"><img src="/imgs/bg-26.webp" alt="Preview image of the work &quot;Global Remittances and Disasters Atlas: &quot;" loading="lazy" class="svelte-19jf779"></div>
-		<div class="title svelte-19jf779"><h3 class="svelte-19jf779">Global Remittances and Disasters Atlas</h3>
-			<h4 class="svelte-19jf779"></h4></div></a>
-	<div class="details svelte-19jf779"><div class="comments svelte-19jf779"><!-- HTML_TAG_START -->with <a href="https://csh.ac.at/visuals/" target="_blank" rel="noopener noreferrer">Complexity Science Hub</a><!-- HTML_TAG_END --></div>
-		
-		
-		</div>
-</article>
-			</div><div class="card-wrapper svelte-ft79wg"><article class="svelte-19jf779"><div class="metadata-wrapper svelte-19jf779">
-		<div class="date svelte-19jf779">
-			May 2026</div>
-		<div class="tags-wrapper"><div class="tag svelte-19jf779">webgl</div></div></div>
-	
-	<a href="https://yizhe-ang.github.io/art-in-transit/" target="_blank" rel="noopener"><div class="img-wrapper svelte-19jf779"><img src="/imgs/bg-23.webp" alt="Preview image of the work &quot;Art in Transit: Mapping an image dataset using Three.js and Maplibre&quot;" loading="lazy" class="svelte-19jf779"></div>
-		<div class="title svelte-19jf779"><h3 class="svelte-19jf779">Art in Transit</h3>
-			<h4 class="svelte-19jf779">Mapping an image dataset using Three.js and Maplibre</h4></div></a>
-	<div class="details svelte-19jf779">
-		
-		
-		</div>
-</article>
-			</div><div class="card-wrapper svelte-ft79wg"><article class="svelte-19jf779"><div class="metadata-wrapper svelte-19jf779">
-		<div class="date svelte-19jf779">
-			Feb 2026</div>
-		<div class="tags-wrapper"><div class="tag svelte-19jf779">webgl</div></div></div>
-	
-	<a href="https://whose-name-comes-up.vercel.app/" target="_blank" rel="noopener"><div class="img-wrapper svelte-19jf779"><img src="/imgs/bg-22.webp" alt="Preview image of the work &quot;Whose Name Comes Up?: Visualizing a co-authorship network in 3D&quot;" loading="lazy" class="svelte-19jf779"></div>
-		<div class="title svelte-19jf779"><h3 class="svelte-19jf779">Whose Name Comes Up?</h3>
-			<h4 class="svelte-19jf779">Visualizing a co-authorship network in 3D</h4></div></a>
-	<div class="details svelte-19jf779">
-		
-		
-		</div>
-</article>
-			</div><div class="card-wrapper svelte-ft79wg"><article class="svelte-19jf779"><div class="metadata-wrapper svelte-19jf779">
-		<div class="date svelte-19jf779">
-			Apr 2025</div>
-		<div class="tags-wrapper"><div class="tag svelte-19jf779">webgl</div></div></div>
-	
-	<a href="https://yizhe-ang.github.io/sg-tourism/" target="_blank" rel="noopener"><div class="img-wrapper svelte-19jf779"><img src="/imgs/bg-20.webp" alt="Preview image of the work &quot;Singapore River Stylized: Blending post-processing shader effects&quot;" loading="lazy" class="svelte-19jf779"></div>
-		<div class="title svelte-19jf779"><h3 class="svelte-19jf779">Singapore River Stylized</h3>
-			<h4 class="svelte-19jf779">Blending post-processing shader effects</h4></div></a>
-	<div class="details svelte-19jf779">
-		
-		
-		</div>
-</article>
-			</div><div class="card-wrapper svelte-ft79wg"><article class="svelte-19jf779"><div class="metadata-wrapper svelte-19jf779">
-		<div class="date svelte-19jf779">
-			Aug 2024</div>
-		<div class="tags-wrapper"><div class="tag svelte-19jf779">webgl</div></div></div>
-	
-	<a href="https://yizhe-ang.github.io/urban-paradise/" target="_blank" rel="noopener"><div class="img-wrapper svelte-19jf779"><img src="/imgs/bg-17.webp" alt="Preview image of the work &quot;Urban Paradise: Procedural Generation and React Three Fiber&quot;" loading="lazy" class="svelte-19jf779"></div>
-		<div class="title svelte-19jf779"><h3 class="svelte-19jf779">Urban Paradise</h3>
-			<h4 class="svelte-19jf779">Procedural Generation and React Three Fiber</h4></div></a>
-	<div class="details svelte-19jf779">
-		
-		
-		</div>
-</article>
-			</div><div class="card-wrapper svelte-ft79wg"><article class="svelte-19jf779"><div class="metadata-wrapper svelte-19jf779">
-		<div class="date svelte-19jf779">
-			Aug 2024</div>
-		<div class="tags-wrapper"><div class="tag svelte-19jf779">webgl</div></div></div>
-	
-	<a href="https://yizhe-ang.github.io/watercolor-painting/" target="_blank" rel="noopener"><div class="img-wrapper svelte-19jf779"><img src="/imgs/bg-18.webp" alt="Preview image of the work &quot;Watercolor Painting: Transformers.js and React Three Fiber&quot;" loading="lazy" class="svelte-19jf779"></div>
-		<div class="title svelte-19jf779"><h3 class="svelte-19jf779">Watercolor Painting</h3>
-			<h4 class="svelte-19jf779">Transformers.js and React Three Fiber</h4></div></a>
-	<div class="details svelte-19jf779">
-		
-		
-		</div>
-</article>
-			</div><div class="card-wrapper svelte-ft79wg"><article class="svelte-19jf779"><div class="metadata-wrapper svelte-19jf779">
-		<div class="date svelte-19jf779">
+		<section class="works svelte-1v8slm2" id="sketches">
+	<div class="title-wrapper svelte-1v8slm2"><h2 class="svelte-1v8slm2">sketches</h2></div>
+	<div class="horizontal-media-scroller svelte-1v8slm2">
+		<div class="card-wrapper svelte-1v8slm2"><article class="svelte-1hw1zwu"><div class="metadata-wrapper svelte-1hw1zwu">
+		<div class="date svelte-1hw1zwu">
 			WIP</div>
-		<div class="tags-wrapper"><div class="tag svelte-19jf779">AI</div><div class="tag svelte-19jf779"> explorable</div></div></div>
-	
-	<a href="https://github.com/yizhe-ang/interactive-transformer" target="_blank" rel="noopener"><div class="img-wrapper svelte-19jf779"><img src="/imgs/bg-14.webp" alt="Preview image of the work &quot;The Interactive Transformer: A visual interface for understanding and interpreting Transformers&quot;" loading="lazy" class="svelte-19jf779"></div>
-		<div class="title svelte-19jf779"><h3 class="svelte-19jf779">The Interactive Transformer</h3>
-			<h4 class="svelte-19jf779">A visual interface for understanding and interpreting Transformers</h4></div></a>
-	<div class="details svelte-19jf779">
+		<div class="tags-wrapper"><div class="tag svelte-1hw1zwu">data story</div></div></div>
+	<a href="https://dark-souls-atlas.vercel.app/" target="_blank" rel="noopener"><div class="img-wrapper svelte-1hw1zwu"><img src="/imgs/bg-27.webp" alt="Preview image of the work &quot;Dark Souls Atlas: Mapping out all pathways of a 3D world&quot;" loading="lazy" class="svelte-1hw1zwu"></div>
+		<div class="title svelte-1hw1zwu"><h3 class="svelte-1hw1zwu">Dark Souls Atlas</h3>
+			<h4 class="svelte-1hw1zwu">Mapping out all pathways of a 3D world</h4></div></a>
+	<div class="details svelte-1hw1zwu">
 		
 		
 		</div>
 </article>
-			</div><div class="card-wrapper svelte-ft79wg"><article class="svelte-19jf779"><div class="metadata-wrapper svelte-19jf779">
-		<div class="date svelte-19jf779">
+			</div><div class="card-wrapper svelte-1v8slm2" style="--i: 1;"><article class="svelte-1hw1zwu"><div class="metadata-wrapper svelte-1hw1zwu">
+		<div class="date svelte-1hw1zwu">
+			Nov 2026</div>
+		<div class="tags-wrapper"><div class="tag svelte-1hw1zwu">data story</div></div></div>
+	<a href="https://vis.csh.ac.at/remittances-and-disasters/" target="_blank" rel="noopener"><div class="img-wrapper svelte-1hw1zwu"><img src="/imgs/bg-26.webp" alt="Preview image of the work &quot;Global Remittances and Disasters Atlas: &quot;" loading="lazy" class="svelte-1hw1zwu"></div>
+		<div class="title svelte-1hw1zwu"><h3 class="svelte-1hw1zwu">Global Remittances and Disasters Atlas</h3>
+			<h4 class="svelte-1hw1zwu"></h4></div></a>
+	<div class="details svelte-1hw1zwu"><div class="comments svelte-1hw1zwu"><!-- HTML_TAG_START -->with <a href="https://csh.ac.at/visuals/" target="_blank" rel="noopener noreferrer">Complexity Science Hub</a><!-- HTML_TAG_END --></div>
+		
+		
+		</div>
+</article>
+			</div><div class="card-wrapper svelte-1v8slm2" style="--i: 2;"><article class="svelte-1hw1zwu"><div class="metadata-wrapper svelte-1hw1zwu">
+		<div class="date svelte-1hw1zwu">
+			May 2026</div>
+		<div class="tags-wrapper"><div class="tag svelte-1hw1zwu">webgl</div></div></div>
+	<a href="https://yizhe-ang.github.io/art-in-transit/" target="_blank" rel="noopener"><div class="img-wrapper svelte-1hw1zwu"><img src="/imgs/bg-23.webp" alt="Preview image of the work &quot;Art in Transit: Mapping an image dataset using Three.js and Maplibre&quot;" loading="lazy" class="svelte-1hw1zwu"></div>
+		<div class="title svelte-1hw1zwu"><h3 class="svelte-1hw1zwu">Art in Transit</h3>
+			<h4 class="svelte-1hw1zwu">Mapping an image dataset using Three.js and Maplibre</h4></div></a>
+	<div class="details svelte-1hw1zwu">
+		
+		
+		</div>
+</article>
+			</div><div class="card-wrapper svelte-1v8slm2" style="--i: 3;"><article class="svelte-1hw1zwu"><div class="metadata-wrapper svelte-1hw1zwu">
+		<div class="date svelte-1hw1zwu">
+			Feb 2026</div>
+		<div class="tags-wrapper"><div class="tag svelte-1hw1zwu">webgl</div></div></div>
+	<a href="https://whose-name-comes-up.vercel.app/" target="_blank" rel="noopener"><div class="img-wrapper svelte-1hw1zwu"><img src="/imgs/bg-22.webp" alt="Preview image of the work &quot;Whose Name Comes Up?: Visualizing a co-authorship network in 3D&quot;" loading="lazy" class="svelte-1hw1zwu"></div>
+		<div class="title svelte-1hw1zwu"><h3 class="svelte-1hw1zwu">Whose Name Comes Up?</h3>
+			<h4 class="svelte-1hw1zwu">Visualizing a co-authorship network in 3D</h4></div></a>
+	<div class="details svelte-1hw1zwu">
+		
+		
+		</div>
+</article>
+			</div><div class="card-wrapper svelte-1v8slm2" style="--i: 4;"><article class="svelte-1hw1zwu"><div class="metadata-wrapper svelte-1hw1zwu">
+		<div class="date svelte-1hw1zwu">
+			Apr 2025</div>
+		<div class="tags-wrapper"><div class="tag svelte-1hw1zwu">webgl</div></div></div>
+	<a href="https://yizhe-ang.github.io/sg-tourism/" target="_blank" rel="noopener"><div class="img-wrapper svelte-1hw1zwu"><img src="/imgs/bg-20.webp" alt="Preview image of the work &quot;Singapore River Stylized: Blending post-processing shader effects&quot;" loading="lazy" class="svelte-1hw1zwu"></div>
+		<div class="title svelte-1hw1zwu"><h3 class="svelte-1hw1zwu">Singapore River Stylized</h3>
+			<h4 class="svelte-1hw1zwu">Blending post-processing shader effects</h4></div></a>
+	<div class="details svelte-1hw1zwu">
+		
+		
+		</div>
+</article>
+			</div><div class="card-wrapper svelte-1v8slm2" style="--i: 5;"><article class="svelte-1hw1zwu"><div class="metadata-wrapper svelte-1hw1zwu">
+		<div class="date svelte-1hw1zwu">
+			Aug 2024</div>
+		<div class="tags-wrapper"><div class="tag svelte-1hw1zwu">webgl</div></div></div>
+	<a href="https://yizhe-ang.github.io/urban-paradise/" target="_blank" rel="noopener"><div class="img-wrapper svelte-1hw1zwu"><img src="/imgs/bg-17.webp" alt="Preview image of the work &quot;Urban Paradise: Procedural Generation and React Three Fiber&quot;" loading="lazy" class="svelte-1hw1zwu"></div>
+		<div class="title svelte-1hw1zwu"><h3 class="svelte-1hw1zwu">Urban Paradise</h3>
+			<h4 class="svelte-1hw1zwu">Procedural Generation and React Three Fiber</h4></div></a>
+	<div class="details svelte-1hw1zwu">
+		
+		
+		</div>
+</article>
+			</div><div class="card-wrapper svelte-1v8slm2" style="--i: 5;"><article class="svelte-1hw1zwu"><div class="metadata-wrapper svelte-1hw1zwu">
+		<div class="date svelte-1hw1zwu">
+			Aug 2024</div>
+		<div class="tags-wrapper"><div class="tag svelte-1hw1zwu">webgl</div></div></div>
+	<a href="https://yizhe-ang.github.io/watercolor-painting/" target="_blank" rel="noopener"><div class="img-wrapper svelte-1hw1zwu"><img src="/imgs/bg-18.webp" alt="Preview image of the work &quot;Watercolor Painting: Transformers.js and React Three Fiber&quot;" loading="lazy" class="svelte-1hw1zwu"></div>
+		<div class="title svelte-1hw1zwu"><h3 class="svelte-1hw1zwu">Watercolor Painting</h3>
+			<h4 class="svelte-1hw1zwu">Transformers.js and React Three Fiber</h4></div></a>
+	<div class="details svelte-1hw1zwu">
+		
+		
+		</div>
+</article>
+			</div><div class="card-wrapper svelte-1v8slm2" style="--i: 5;"><article class="svelte-1hw1zwu"><div class="metadata-wrapper svelte-1hw1zwu">
+		<div class="date svelte-1hw1zwu">
+			WIP</div>
+		<div class="tags-wrapper"><div class="tag svelte-1hw1zwu">AI</div><div class="tag svelte-1hw1zwu"> explorable</div></div></div>
+	<a href="https://github.com/yizhe-ang/interactive-transformer" target="_blank" rel="noopener"><div class="img-wrapper svelte-1hw1zwu"><img src="/imgs/bg-14.webp" alt="Preview image of the work &quot;The Interactive Transformer: A visual interface for understanding and interpreting Transformers&quot;" loading="lazy" class="svelte-1hw1zwu"></div>
+		<div class="title svelte-1hw1zwu"><h3 class="svelte-1hw1zwu">The Interactive Transformer</h3>
+			<h4 class="svelte-1hw1zwu">A visual interface for understanding and interpreting Transformers</h4></div></a>
+	<div class="details svelte-1hw1zwu">
+		
+		
+		</div>
+</article>
+			</div><div class="card-wrapper svelte-1v8slm2" style="--i: 5;"><article class="svelte-1hw1zwu"><div class="metadata-wrapper svelte-1hw1zwu">
+		<div class="date svelte-1hw1zwu">
 			Jan 2024</div>
-		<div class="tags-wrapper"><div class="tag svelte-19jf779">webgl</div></div></div>
-	
-	<a href="https://yizhe-ang.github.io/image-color-palette/" target="_blank" rel="noopener"><div class="img-wrapper svelte-19jf779"><img src="/imgs/bg-16.webp" alt="Preview image of the work &quot;Color Palettes from Images: Particles and React Three Fiber&quot;" loading="lazy" class="svelte-19jf779"></div>
-		<div class="title svelte-19jf779"><h3 class="svelte-19jf779">Color Palettes from Images</h3>
-			<h4 class="svelte-19jf779">Particles and React Three Fiber</h4></div></a>
-	<div class="details svelte-19jf779">
+		<div class="tags-wrapper"><div class="tag svelte-1hw1zwu">webgl</div></div></div>
+	<a href="https://yizhe-ang.github.io/image-color-palette/" target="_blank" rel="noopener"><div class="img-wrapper svelte-1hw1zwu"><img src="/imgs/bg-16.webp" alt="Preview image of the work &quot;Color Palettes from Images: Particles and React Three Fiber&quot;" loading="lazy" class="svelte-1hw1zwu"></div>
+		<div class="title svelte-1hw1zwu"><h3 class="svelte-1hw1zwu">Color Palettes from Images</h3>
+			<h4 class="svelte-1hw1zwu">Particles and React Three Fiber</h4></div></a>
+	<div class="details svelte-1hw1zwu">
 		
 		
 		</div>
 </article>
-			</div><div class="card-wrapper svelte-ft79wg"><article class="svelte-19jf779"><div class="metadata-wrapper svelte-19jf779">
-		<div class="date svelte-19jf779">
+			</div><div class="card-wrapper svelte-1v8slm2" style="--i: 5;"><article class="svelte-1hw1zwu"><div class="metadata-wrapper svelte-1hw1zwu">
+		<div class="date svelte-1hw1zwu">
 			Dec 2023</div>
-		<div class="tags-wrapper"><div class="tag svelte-19jf779">webgl</div></div></div>
-	
-	<a href="https://yizhe-ang.github.io/everton-road-sg/" target="_blank" rel="noopener"><div class="img-wrapper svelte-19jf779"><img src="/imgs/bg-15.webp" alt="Preview image of the work &quot;Everton Road: Gaussian Splatting and React Three Fiber&quot;" loading="lazy" class="svelte-19jf779"></div>
-		<div class="title svelte-19jf779"><h3 class="svelte-19jf779">Everton Road</h3>
-			<h4 class="svelte-19jf779">Gaussian Splatting and React Three Fiber</h4></div></a>
-	<div class="details svelte-19jf779">
+		<div class="tags-wrapper"><div class="tag svelte-1hw1zwu">webgl</div></div></div>
+	<a href="https://yizhe-ang.github.io/everton-road-sg/" target="_blank" rel="noopener"><div class="img-wrapper svelte-1hw1zwu"><img src="/imgs/bg-15.webp" alt="Preview image of the work &quot;Everton Road: Gaussian Splatting and React Three Fiber&quot;" loading="lazy" class="svelte-1hw1zwu"></div>
+		<div class="title svelte-1hw1zwu"><h3 class="svelte-1hw1zwu">Everton Road</h3>
+			<h4 class="svelte-1hw1zwu">Gaussian Splatting and React Three Fiber</h4></div></a>
+	<div class="details svelte-1hw1zwu">
 		
 		
 		</div>
 </article>
-			</div><div class="card-wrapper svelte-ft79wg"><article class="svelte-19jf779"><div class="metadata-wrapper svelte-19jf779">
-		<div class="date svelte-19jf779">
+			</div><div class="card-wrapper svelte-1v8slm2" style="--i: 5;"><article class="svelte-1hw1zwu"><div class="metadata-wrapper svelte-1hw1zwu">
+		<div class="date svelte-1hw1zwu">
 			Jan 2023</div>
-		<div class="tags-wrapper"><div class="tag svelte-19jf779">data viz</div></div></div>
-	
-	<a href="https://yizhe-ang.github.io/color-photo-viz/" target="_blank" rel="noopener"><div class="img-wrapper svelte-19jf779"><img src="/imgs/bg-12.webp" alt="Preview image of the work &quot;Photos &amp; Colors in Space: Three.js&quot;" loading="lazy" class="svelte-19jf779"></div>
-		<div class="title svelte-19jf779"><h3 class="svelte-19jf779">Photos &amp; Colors in Space</h3>
-			<h4 class="svelte-19jf779">Three.js</h4></div></a>
-	<div class="details svelte-19jf779">
+		<div class="tags-wrapper"><div class="tag svelte-1hw1zwu">data viz</div></div></div>
+	<a href="https://yizhe-ang.github.io/color-photo-viz/" target="_blank" rel="noopener"><div class="img-wrapper svelte-1hw1zwu"><img src="/imgs/bg-12.webp" alt="Preview image of the work &quot;Photos &amp; Colors in Space: Three.js&quot;" loading="lazy" class="svelte-1hw1zwu"></div>
+		<div class="title svelte-1hw1zwu"><h3 class="svelte-1hw1zwu">Photos &amp; Colors in Space</h3>
+			<h4 class="svelte-1hw1zwu">Three.js</h4></div></a>
+	<div class="details svelte-1hw1zwu">
 		
 		
 		</div>
 </article>
-			</div><div class="card-wrapper svelte-ft79wg"><article class="svelte-19jf779"><div class="metadata-wrapper svelte-19jf779">
-		<div class="date svelte-19jf779">
+			</div><div class="card-wrapper svelte-1v8slm2" style="--i: 5;"><article class="svelte-1hw1zwu"><div class="metadata-wrapper svelte-1hw1zwu">
+		<div class="date svelte-1hw1zwu">
 			Jan 2023</div>
-		<div class="tags-wrapper"><div class="tag svelte-19jf779">data viz</div></div></div>
-	
-	<a href="https://github.com/yizhe-ang/threejs-instancing-images" target="_blank" rel="noopener"><div class="img-wrapper svelte-19jf779"><img src="/imgs/bg-10.webp" alt="Preview image of the work &quot;Visualizing Images at Scale with Instancing: Three.js&quot;" loading="lazy" class="svelte-19jf779"></div>
-		<div class="title svelte-19jf779"><h3 class="svelte-19jf779">Visualizing Images at Scale with Instancing</h3>
-			<h4 class="svelte-19jf779">Three.js</h4></div></a>
-	<div class="details svelte-19jf779">
+		<div class="tags-wrapper"><div class="tag svelte-1hw1zwu">data viz</div></div></div>
+	<a href="https://github.com/yizhe-ang/threejs-instancing-images" target="_blank" rel="noopener"><div class="img-wrapper svelte-1hw1zwu"><img src="/imgs/bg-10.webp" alt="Preview image of the work &quot;Visualizing Images at Scale with Instancing: Three.js&quot;" loading="lazy" class="svelte-1hw1zwu"></div>
+		<div class="title svelte-1hw1zwu"><h3 class="svelte-1hw1zwu">Visualizing Images at Scale with Instancing</h3>
+			<h4 class="svelte-1hw1zwu">Three.js</h4></div></a>
+	<div class="details svelte-1hw1zwu">
 		
 		
 		</div>
 </article>
-			</div><div class="card-wrapper svelte-ft79wg"><article class="svelte-19jf779"><div class="metadata-wrapper svelte-19jf779">
-		<div class="date svelte-19jf779">
+			</div><div class="card-wrapper svelte-1v8slm2" style="--i: 5;"><article class="svelte-1hw1zwu"><div class="metadata-wrapper svelte-1hw1zwu">
+		<div class="date svelte-1hw1zwu">
 			Oct 2022</div>
-		<div class="tags-wrapper"><div class="tag svelte-19jf779">data viz</div></div></div>
-	
-	<a href="https://www.sveltecharts.com/charts/1cb92d30-c6ea-4947-8994-b21d2aac5d9d" target="_blank" rel="noopener"><div class="img-wrapper svelte-19jf779"><img src="/imgs/bg-9.webp" alt="Preview image of the work &quot;Climate Spiral: Three.js&quot;" loading="lazy" class="svelte-19jf779"></div>
-		<div class="title svelte-19jf779"><h3 class="svelte-19jf779">Climate Spiral</h3>
-			<h4 class="svelte-19jf779">Three.js</h4></div></a>
-	<div class="details svelte-19jf779">
+		<div class="tags-wrapper"><div class="tag svelte-1hw1zwu">data viz</div></div></div>
+	<a href="https://www.sveltecharts.com/charts/1cb92d30-c6ea-4947-8994-b21d2aac5d9d" target="_blank" rel="noopener"><div class="img-wrapper svelte-1hw1zwu"><img src="/imgs/bg-9.webp" alt="Preview image of the work &quot;Climate Spiral: Three.js&quot;" loading="lazy" class="svelte-1hw1zwu"></div>
+		<div class="title svelte-1hw1zwu"><h3 class="svelte-1hw1zwu">Climate Spiral</h3>
+			<h4 class="svelte-1hw1zwu">Three.js</h4></div></a>
+	<div class="details svelte-1hw1zwu">
 		
 		
 		</div>
 </article>
-			</div><div class="card-wrapper svelte-ft79wg"><article class="svelte-19jf779"><div class="metadata-wrapper svelte-19jf779">
-		<div class="date svelte-19jf779">
+			</div><div class="card-wrapper svelte-1v8slm2" style="--i: 5;"><article class="svelte-1hw1zwu"><div class="metadata-wrapper svelte-1hw1zwu">
+		<div class="date svelte-1hw1zwu">
 			Mar 2022</div>
-		<div class="tags-wrapper"><div class="tag svelte-19jf779">data viz</div></div></div>
-	
-	<a href="https://trade-network-vis.vercel.app/" target="_blank" rel="noopener"><div class="img-wrapper svelte-19jf779"><img src="/imgs/bg-5.webp" alt="Preview image of the work &quot;Global Trade Network: Interactives&quot;" loading="lazy" class="svelte-19jf779"></div>
-		<div class="title svelte-19jf779"><h3 class="svelte-19jf779">Global Trade Network</h3>
-			<h4 class="svelte-19jf779">Interactives</h4></div></a>
-	<div class="details svelte-19jf779">
+		<div class="tags-wrapper"><div class="tag svelte-1hw1zwu">data viz</div></div></div>
+	<a href="https://trade-network-vis.vercel.app/" target="_blank" rel="noopener"><div class="img-wrapper svelte-1hw1zwu"><img src="/imgs/bg-5.webp" alt="Preview image of the work &quot;Global Trade Network: Interactives&quot;" loading="lazy" class="svelte-1hw1zwu"></div>
+		<div class="title svelte-1hw1zwu"><h3 class="svelte-1hw1zwu">Global Trade Network</h3>
+			<h4 class="svelte-1hw1zwu">Interactives</h4></div></a>
+	<div class="details svelte-1hw1zwu">
 		
 		
 		</div>
 </article>
-			</div><div class="card-wrapper svelte-ft79wg"><article class="svelte-19jf779"><div class="metadata-wrapper svelte-19jf779">
-		<div class="date svelte-19jf779">
+			</div><div class="card-wrapper svelte-1v8slm2" style="--i: 5;"><article class="svelte-1hw1zwu"><div class="metadata-wrapper svelte-1hw1zwu">
+		<div class="date svelte-1hw1zwu">
 			Oct 2021</div>
-		<div class="tags-wrapper"><div class="tag svelte-19jf779">data science</div></div></div>
-	
-	<a href="https://observablehq.com/@yizhe-ang/interactive-visualization-of-linear-regression" target="_blank" rel="noopener"><div class="img-wrapper svelte-19jf779"><img src="/imgs/bg-4.webp" alt="Preview image of the work &quot;Linear Regression: Interactives&quot;" loading="lazy" class="svelte-19jf779"></div>
-		<div class="title svelte-19jf779"><h3 class="svelte-19jf779">Linear Regression</h3>
-			<h4 class="svelte-19jf779">Interactives</h4></div></a>
-	<div class="details svelte-19jf779">
+		<div class="tags-wrapper"><div class="tag svelte-1hw1zwu">data science</div></div></div>
+	<a href="https://observablehq.com/@yizhe-ang/interactive-visualization-of-linear-regression" target="_blank" rel="noopener"><div class="img-wrapper svelte-1hw1zwu"><img src="/imgs/bg-4.webp" alt="Preview image of the work &quot;Linear Regression: Interactives&quot;" loading="lazy" class="svelte-1hw1zwu"></div>
+		<div class="title svelte-1hw1zwu"><h3 class="svelte-1hw1zwu">Linear Regression</h3>
+			<h4 class="svelte-1hw1zwu">Interactives</h4></div></a>
+	<div class="details svelte-1hw1zwu">
 		
 		
 		</div>
 </article>
 			</div></div>
 </section></main>
-	<footer class="svelte-19t9m59">
-	<a class="kofi-link svelte-19t9m59" href="https://ko-fi.com/U7U4NH69A" target="_blank"><img height="48" style="border:0px;height:48px;" src="https://storage.ko-fi.com/cdn/kofi5.png?v=3" border="0" alt="Buy Me a Coffee at ko-fi.com"></a>
+	<footer class="svelte-1qnvv7o"><a class="kofi-link svelte-1qnvv7o" href="https://ko-fi.com/U7U4NH69A" target="_blank"><img height="48" style="border:0px;height:48px;" src="https://storage.ko-fi.com/cdn/kofi5.png?v=3" border="0" alt="Buy Me a Coffee at ko-fi.com"></a>
 </footer>
 </div>
 
 
-		<script type="module" data-sveltekit-hydrate="1exxk5i">
-		import { start } from "/_app/immutable/start-61ef02b1.js";
-		start({
-			target: document.querySelector('[data-sveltekit-hydrate="1exxk5i"]').parentNode,
-			paths: {"base":"","assets":""},
-			session: {},
-			route: true,
-			spa: false,
-			trailing_slash: "always",
-			hydrate: {
-				status: 200,
-				error: null,
-				nodes: [0, 2],
-				params: {},
-				routeId: ""
-			}
-		});
-	</script><script type="application/json" sveltekit:data-type="props">{}</script>
 	</body>
 </html>
