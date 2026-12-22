@@ -111,7 +111,7 @@
 		font-family: var(--font-decorative);
 		font-size: var(--12px);
 		font-weight: 900;
-		color: var(--color-gray-400);
+		color: var(--color-gray-500);
 		text-transform: uppercase;
 	}
 
@@ -120,7 +120,7 @@
 		padding: 2px 6px;
 		margin-right: 8px;
 
-		color: var(--color-gray-500);
+		color: var(--color-gray-600);
 		font-family: var(--font-decorative);
 		/* font-family: var(--font-body); */
 		font-size: var(--10px);
@@ -254,12 +254,12 @@
 		border-radius: 5px;
 
 		/* background-color: var(--color-lighter-blue); */
-		color: var(--color-gray-400);
+		color: var(--color-gray-500);
 		font-size: var(--16px);
 	}
 
 	:global(.comments a, .award a) {
-		--text-color: var(--color-gray-500);
+		--text-color: var(--color-gray-600);
 
 		color: var(--text-color);
 

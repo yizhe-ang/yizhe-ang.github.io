@@ -33,7 +33,7 @@
 <style>
 	svg {
 		overflow: visible;
-		stroke: var(--color-gray-400);
+		stroke: var(--color-gray-500);
 		transition: stroke 200ms;
 	}
 
